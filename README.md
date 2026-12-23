@@ -168,13 +168,13 @@ Studio Titanium is the default: a neutral OLED monochrome that keeps the colors 
 - **Linux only**: WebKitGTK and GTK3 development headers:
   ```bash
   # Debian / Ubuntu / Linux Mint
-  sudo apt install libgtk-3-dev libwebkit2gtk-4.0-dev
+  sudo apt install libgtk-3-dev libwebkit2gtk-4.1-dev
 
   # Fedora
-  sudo dnf install gtk3-devel webkit2gtk4.0-devel
+  sudo dnf install gtk3-devel webkit2gtk4.1-devel
 
   # Arch Linux / Manjaro
-  sudo pacman -S gtk3 webkit2gtk
+  sudo pacman -S gtk3 webkit2gtk-4.1 
   ```
 
 ### Build Steps
